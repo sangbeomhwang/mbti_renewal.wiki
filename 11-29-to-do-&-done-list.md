@@ -10,6 +10,12 @@
 * css 추가 작업(color.css 파일 작업)
 
 # o-ogie
+## To Do
+* css파일 마무리 통합.
+* 현재까지 작업 테스트. 검토 및 수정.
+* 다음 페이지 특정 위치 이동 작업.
+* answer클릭시 scroll down기능구현.
+
 
 ## Done
 * 분담했던 css작업을 한 파일로 통합
