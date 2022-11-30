@@ -16,6 +16,12 @@
 
 # o-ogie
 ## To Do
-* 
+* main페이지 작업
+* main.css 작업, 설문지 css 다듬기
+* 상단 고정 메뉴 만들기.
 
 ## Done
+* main페이지 작업 완료
+* 모든 survey visual 부분 css 추가작업 완료.
+( img, tips 고치기/ shape추가)
+* 상단 고정 메뉴 만들기 완료.
